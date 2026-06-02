@@ -6,7 +6,7 @@ public class Task1 {
         Scanner scanner = new Scanner(System.in);
         Random random = new Random();
 
-        System.out.print("Введіть розмір масиву: ");
+        System.out.print("Enter the array size: ");
         int n = scanner.nextInt();
 
         int[] arr = new int[n];
@@ -15,7 +15,7 @@ public class Task1 {
             arr[i] = random.nextInt(100) + 1; // від 1 до 100
         }
 
-        System.out.println("Згенерований масив:");
+        System.out.println("Generated array:");
         printArray(arr);
 
         int evenCount = 0, oddCount = 0;
@@ -25,8 +25,8 @@ public class Task1 {
             else oddCount++;
         }
 
-        System.out.println("Кількість парних чисел: " + evenCount);
-        System.out.println("Кількість непарних чисел: " + oddCount);
+        System.out.println("Number of even numbers: " + evenCount);
+        System.out.println("Number of odd numbers: " + oddCount);
     }
 
     public static void printArray(int[] arr) {
